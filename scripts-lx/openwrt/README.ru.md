@@ -4,6 +4,12 @@
 
 Установщик добавляет на роутер с OpenWrt отдельный Wi-Fi; весь его трафик идёт через ядро sing-box-lx на самом роутере. Основная сеть от ядра не зависит: ошибка в конфиге не отрежет SSH и LAN.
 
+Для штатной LAN OpenWrt 25.12 с выходом через VPN используйте
+[lxd-openwrt-lan-setup.sh](lxd-openwrt-lan-setup.sh) и
+[руководство по настройке LAN](../../docs-lx/openwrt-vpn-lan.ru.md).
+В нём описаны установка демона, `--check`, `--apply`, проверка по кабелю
+и `--restore`.
+
 > 📖 Ручная сборка того же сегмента по шагам: [VPN-SSID поверх lxd-демона](https://github.com/Leadaxe/sing-box-lx/blob/lx/docs-lx/openwrt-vpn-ssid.ru.md).
 > Демон, `daemon.json`, сопряжение, телеметрия: [Демон lxd](https://github.com/Leadaxe/sing-box-lx/blob/lx/docs-lx/lxd-daemon.ru.md).
 

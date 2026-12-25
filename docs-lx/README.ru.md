@@ -64,6 +64,7 @@
 | [lxd-grpc-api.ru.md](lxd-grpc-api.ru.md) | Как клиент читает живое состояние демона по gRPC. |
 | [lx-observability.ru.md](lx-observability.ru.md) | Дополнения клиентского API, которые вызывает L×Box. |
 | [openwrt-vpn-ssid.ru.md](openwrt-vpn-ssid.ru.md) | Отдельный Wi-Fi на OpenWrt, трафик которого идёт через ядро. |
+| [openwrt-vpn-lan.ru.md](openwrt-vpn-lan.ru.md) | Вся штатная LAN OpenWrt 25.12 с выходом через VPN. |
 
 ## Проект
 

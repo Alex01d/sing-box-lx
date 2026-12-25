@@ -4,6 +4,11 @@
 
 The installer adds a separate Wi-Fi network to an OpenWrt router; all its traffic goes through the sing-box-lx core on the router. The main network does not depend on the core: a broken config cannot cut off SSH or LAN.
 
+To route the router's existing LAN through the VPN on OpenWrt 25.12, use
+[lxd-openwrt-lan-setup.sh](lxd-openwrt-lan-setup.sh) and the
+[LAN gateway guide](../../docs-lx/openwrt-vpn-lan.md). The guide covers daemon
+setup, `--check`, `--apply`, wired tests and `--restore`.
+
 > 📖 The manual build of the same segment, step by step: [A VPN SSID over the lxd daemon](https://github.com/Leadaxe/sing-box-lx/blob/lx/docs-lx/openwrt-vpn-ssid.md).
 > The daemon, `daemon.json`, pairing, telemetry: [The lxd daemon](https://github.com/Leadaxe/sing-box-lx/blob/lx/docs-lx/lxd-daemon.md).
 

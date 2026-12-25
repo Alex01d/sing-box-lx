@@ -64,6 +64,7 @@ core supports it.
 | [lxd-grpc-api.md](lxd-grpc-api.md) | How a client reads the live state of the daemon over gRPC. |
 | [lx-observability.md](lx-observability.md) | The additions to the client API that L×Box calls. |
 | [openwrt-vpn-ssid.md](openwrt-vpn-ssid.md) | A separate Wi-Fi on OpenWrt whose traffic goes through the core. |
+| [openwrt-vpn-lan.md](openwrt-vpn-lan.md) | Route the existing LAN on OpenWrt 25.12 through the VPN. |
 
 ## The project
 
